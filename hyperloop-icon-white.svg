@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="128" viewBox="0 0 240 128">
+  <title>Hyperloop IOI symbol</title>
+  <g fill="#ffffff">
+    <rect x="0" y="0" width="40" height="128"/>
+    <circle cx="120" cy="64" r="64"/>
+    <rect x="200" y="0" width="40" height="128"/>
+  </g>
+</svg>
